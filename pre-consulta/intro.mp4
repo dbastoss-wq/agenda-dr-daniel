@@ -1,0 +1,58 @@
+AJUSTE DA PÁGINA pre-consulta/index.html
+
+1. No CSS, substitua as quatro regras atuais .hero, .hero .intro, .hero h1 e .hero .sub por:
+
+.hero{
+  background:transparent;
+  color:var(--marrom);
+  margin:-22px -18px 22px;
+  padding:22px 18px 0;
+  border-radius:0;
+}
+.hero .intro{
+  margin:0 0 20px;
+  border-radius:18px;
+  aspect-ratio:16/9;
+  background:var(--bege);
+  box-shadow:0 12px 30px -15px rgba(71,58,53,.3);
+}
+.hero__texto{
+  background:linear-gradient(180deg,#3D2A2F 0%,#54313B 100%);
+  color:var(--marfim);
+  margin:0 -18px;
+  padding:27px 22px 30px;
+  border-radius:0 0 26px 26px;
+}
+.hero__texto h1{
+  color:var(--marfim);
+  font-size:clamp(2.35rem,9.5vw,3.4rem);
+  line-height:1.05;
+  letter-spacing:-.01em;
+  margin:10px 0 12px;
+}
+.hero__texto .sub{
+  color:#E9DFD9;
+  margin:0;
+  font-size:1.05rem;
+}
+
+2. Na primeira seção HTML, substitua:
+
+  <p class="eyebrow">Antes da teleconsulta</p>
+  <h1 id="t0" tabindex="-1">Formulário <span style="white-space:nowrap">pré-consulta</span></h1>
+  <p class="sub">Para aproveitarmos bem o tempo, peço que você preencha antes esta ficha rápida.</p>
+
+por:
+
+  <div class="hero__texto">
+    <p class="eyebrow">Antes da teleconsulta</p>
+    <h1 id="t0" tabindex="-1">Formulário <span style="white-space:nowrap">pré-consulta</span></h1>
+    <p class="sub">Para aproveitarmos bem o tempo, peço que você 
+preencha antes esta ficha rápida.</p>
+  </div>
+
+3. O vídeo já está configurado para procurar intro.webm e intro.mp4 na pasta pre-consulta/. Envie o arquivo de vídeo para essa pasta com o nome intro.mp4. Se não houver versão WebM, remova a linha da fonte intro.webm. Se não houver imagem de capa, remova poster="intro-poster.jpg" da tag video.
+
+4. Preserve o restante do HTML e todo o JavaScript: campos, validações, salvamento automático, etapas, Netlify Forms e avisos.
+
+5. Salve index.html e adicione intro.mp4 à pasta pre-consulta/ no repositório. Se o Netlify estiver conectado ao GitHub, a publicação deverá iniciar automaticamente após o commit.
